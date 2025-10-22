@@ -1,0 +1,35 @@
+[
+  {
+    "Division": 1,
+    "Team": "Team A",
+    "Record": "9-0",
+    "Tier 1 AVG": 4.2,
+    "Tier 2 AVG": 1.9,
+    "Total Points": 21.3,
+    "Seed": 1,
+    "Playoff": "\u2705 Qualified",
+    "Completed Games": 9
+  },
+  {
+    "Division": 1,
+    "Team": "Team B",
+    "Record": "8-1",
+    "Tier 1 AVG": 4.0,
+    "Tier 2 AVG": 1.8,
+    "Total Points": 20.2,
+    "Seed": 1,
+    "Playoff": "\u2705 Qualified",
+    "Completed Games": 9
+  },
+  {
+    "Division": 2,
+    "Team": "Team C",
+    "Record": "7-2",
+    "Tier 1 AVG": 3.5,
+    "Tier 2 AVG": 1.5,
+    "Total Points": 17.0,
+    "Seed": 2,
+    "Playoff": "\u2705 Qualified",
+    "Completed Games": 9
+  }
+]
